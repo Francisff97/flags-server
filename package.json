@@ -1,22 +1,12 @@
 {
   "name": "flags-server",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "description": "Feature flags and Discord config per BaseForge installation",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
-  },
-  "dependencies": {
-    "@vercel/kv": "1.0.0",
-    "next": "14.2.5",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "node":""
-  },
-  "devDependencies": {
-    "typescript": "^5.6.2",
-    "@types/react": "^18.3.3",
-    "@types/node": "^20.14.9"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   }
 }
